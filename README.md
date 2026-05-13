@@ -4,16 +4,20 @@ Hi, I'm Mohamed — a Business Administration graduate specializing in Accountin
 
 ## Projects
 
-### 1. Personal Finance Tracker
+### Personal Finance Tracker
 A Power BI dashboard tracking personal income, expenses, and savings trends.
 - Built with Power BI Desktop
 - Includes slicers, KPI cards, and trend charts
 
-### 2. Sales Performance Dashboard — Gulf Tech Solutions
+![Personal Finance Tracker](Screenshot%202026-05-13%20235259.png)
+
+### Sales Performance Dashboard — Gulf Tech Solutions
 A sales analytics dashboard simulating a Gulf-based tech company.
 - Built with Power BI Desktop
 - Covers revenue by region, product performance, and monthly trends
 - Uses DAX measures for dynamic KPIs
+
+![Sales Performance Dashboard](Screenshot%202026-05-13%20235215.png)
 
 ## Skills
 - Power BI (DAX, Data Modeling, Power Query)
